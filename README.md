@@ -29,6 +29,7 @@ Identificar padrões de vulnerabilidade e perfis de risco por bairro para auxili
 O projeto gera insights sobre quais bairros possuem maior "silêncio epidemiológico" (alto volume com grande atraso) e quais necessitam de intervenções imediatas de controle de vetores.
 
 ## 📥 Como executar
-1. Instale as dependências:
+1. Execute o ambiente python 3.12 ou 3.13
+2. Instale as dependências:
    ```bash
    pip install pysus pandas scikit-learn rapidfuzz matplotlib seaborn
